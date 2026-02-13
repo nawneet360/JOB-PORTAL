@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JobPortal - Modern Job Search Platform
 
-## Getting Started
+A beautiful, modern job portal frontend built with Next.js, TypeScript, and Tailwind CSS. This application provides a comprehensive job search experience for both job seekers and employers.
 
-First, run the development server:
+## 🌟 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Job Listings**: Browse and search through curated job opportunities
+- **Advanced Search**: Filter jobs by location, type, salary, and more
+- **Company Profiles**: Explore companies and their open positions
+- **User Dashboard**: Manage applications, saved jobs, and profile
+- **Responsive Design**: Optimized for all device sizes
+- **Modern UI**: Clean, professional interface with excellent UX
+
+## 🚀 Tech Stack
+
+- **Frontend**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Components**: Headless UI
+- **Date Handling**: date-fns
+- **Utilities**: clsx for conditional classes
+
+## 📁 Project Structure
+
+```
+src/
+├── app/                    # Next.js App Router pages
+│   ├── companies/         # Companies listing page
+│   ├── dashboard/         # User dashboard
+│   ├── jobs/[id]/        # Individual job details
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Home page
+├── components/            # Reusable components
+│   ├── Header.tsx         # Navigation header
+│   ├── SearchBar.tsx      # Job search component
+│   └── JobCard.tsx        # Job listing card
+├── data/                  # Mock data
+│   └── mockData.ts        # Sample jobs and companies
+├── types/                 # TypeScript definitions
+│   └── index.ts           # Type definitions
+└── styles/
+    └── globals.css        # Global styles
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Key Components
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Header
+- Responsive navigation with mobile menu
+- User authentication state
+- Company logo and branding
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### SearchBar
+- Job title and location search
+- Advanced filtering options
+- Real-time search results
 
-## Learn More
+### JobCard
+- Job details display
+- Company information
+- Apply and save functionality
+- Featured job highlighting
 
-To learn more about Next.js, take a look at the following resources:
+### Dashboard
+- User profile management
+- Application tracking
+- Saved jobs management
+- Activity overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 💼 Mock Data
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The application includes realistic mock data featuring:
+- 6+ sample job listings across different industries
+- 3 company profiles with detailed information
+- Sample user profiles for job seekers
+- Various job types (full-time, part-time, contract, remote)
 
-## Deploy on Vercel
+## 🏗️ Getting Started
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+3. **Open in browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🔧 Development
+
+- **Hot Reload**: Automatic page refresh on file changes
+- **TypeScript**: Full type safety and IntelliSense
+- **ESLint**: Code linting and formatting
+- **Tailwind CSS**: Utility-first styling approach
+
+## 📱 Responsive Design
+
+The application is fully responsive and optimized for:
+- Desktop computers (1200px+)
+- Tablets (768px - 1199px)
+- Mobile devices (320px - 767px)
+
+## 🎯 Future Enhancements
+
+- Authentication integration
+- Backend API connection
+- Advanced filtering and sorting
+- Real-time notifications
+- Application management system
+- Employer job posting interface
+
+## 📄 License
+
+This project is licensed under the MIT License.
