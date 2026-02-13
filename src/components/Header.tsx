@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Search, User, Bell, Briefcase } from 'lucide-react';
+import { Menu, X, User, Bell, Briefcase } from 'lucide-react';
 import clsx from 'clsx';
 import { sampleUser } from '@/data/mockData';
 

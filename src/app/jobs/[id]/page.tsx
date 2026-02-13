@@ -1,7 +1,7 @@
 'use client';
 
 import { notFound } from 'next/navigation';
-import { MapPin, Clock, DollarSign, Building2, Star, Calendar, Users, CheckCircle } from 'lucide-react';
+import { MapPin, Clock, DollarSign, Building2, Star, Users, CheckCircle } from 'lucide-react';
 import { jobs } from '@/data/mockData';
 import { formatDistanceToNow, format } from 'date-fns';
 

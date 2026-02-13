@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { sampleUser } from '@/data/mockData';
 import { JobSeekerProfile } from '@/types';
-import { User, Mail, MapPin, Briefcase, GraduationCap, Edit3, Bell, Heart, Eye } from 'lucide-react';
+import { User, Briefcase, Edit3, Heart, Eye } from 'lucide-react';
 
 export default function DashboardPage() {
   const [activeTab, setActiveTab] = useState('overview');
@@ -63,7 +63,7 @@ export default function DashboardPage() {
                     Welcome back, {user.name}!
                   </h1>
                   <p className="text-gray-600">
-                    Here's what's happening with your job search.
+                    Here&apos;s what&apos;s happening with your job search.
                   </p>
                 </div>
 
@@ -200,7 +200,7 @@ export default function DashboardPage() {
                 <div className="text-center py-8">
                   <Heart className="h-12 w-12 text-gray-400 mx-auto mb-4" />
                   <p className="text-gray-600">No saved jobs yet</p>
-                  <p className="text-sm text-gray-500">Save jobs you're interested in to view them here</p>
+                  <p className="text-sm text-gray-500">Save jobs you&apos;re interested in to view them here</p>
                 </div>
               </div>
             )}
